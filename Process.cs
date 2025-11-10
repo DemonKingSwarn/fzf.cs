@@ -58,7 +58,7 @@ namespace DemonKingSwarn.utils.fzf.process
             Dictionary<string, object> opts = null
         )
         {
-            var optionList = FzfOptions.GetOpts(); // could be expanded if opts are passed
+            var optionList = FzfOptions.GetOpts();
             return new Fzf(executable, optionList);
         }
 
